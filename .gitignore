@@ -1,0 +1,13 @@
+*.csv
+*.pt
+*.bin
+*.npy
+saved_model/
+model_checkpoint*/
+results_*/
+__pycache__/
+*.pyc
+logs/
+.ipynb_checkpoints/
+*.h5
+wandb/
